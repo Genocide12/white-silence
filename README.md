@@ -1,3 +1,24 @@
+<!-- GEN-REPO-SHOWCASE -->
+<p align="center"><img src=".github/gen-cover.svg" alt="White Silence — project cover" width="100%"></p>
+
+# White Silence
+
+[Русский](#русский) · [English](#english) · [Website](https://genocide12.github.io/white-silence/) · [Releases](https://github.com/Genocide12/white-silence/releases) · [Issues](https://github.com/Genocide12/white-silence/issues) · [GEN Projects](https://genocide12.github.io/)
+
+## Русский
+
+Игровой проект о выживании в условиях зимы на Русском Севере в 1917 году. Изометрическая графика и элементы bullet-heaven.
+
+[Инструкции и запуск](.github/GEN-GUIDE.md)
+
+## English
+
+Survival game set in the Russian North during the winter of 1917, with isometric graphics and bullet-heaven elements.
+
+[Setup and release notes](.github/GEN-GUIDE.md)
+
+<!-- /GEN-REPO-SHOWCASE -->
+
 <!-- GEN-CATALOG-OVERVIEW -->
 ## О проекте / About
 
