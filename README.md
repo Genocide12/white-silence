@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Игровой проект о выживании в условиях зимы на Русском Севере в 1917 году. Изометрическая графика и элементы bullet-heaven.
+
+**EN.** Survival game set in the Russian North during the winter of 1917, with isometric graphics and bullet-heaven elements.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/white-silence) · [Открыть / Open](https://genocide12.github.io/white-silence/)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # Белое Безмолвие: Безумный Дед 🌅
 
 **Одна ночь на станции Пристань-Тихая. Зима 1917. Дожить до рассвета —
